@@ -85,7 +85,6 @@ class ApplicationResponse:
         r.title = data['title']
         r.uri = data['uri']
         r.service_url = data['service_url']
-        r.success = data['success']
         r.has_references = data['has_references']
         r.count = data['count']
         r.items = [Item.load_from_json(a) for a in data['items']] if data['items'] is not None else None
