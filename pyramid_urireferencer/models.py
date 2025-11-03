@@ -29,8 +29,6 @@ class RegistryResponse:
         will be parsed as json).
         '''
         r = RegistryResponse(None, None, None, None, None)
-        if isinstance(data, str):
-            data = json.loads(data)
         r.query_uri = data['query_uri']
         r.success = data['success']
         r.has_references = data['has_references']
